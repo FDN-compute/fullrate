@@ -1,0 +1,7 @@
+Fullrate
+Copyright 2026 FDN Labs Inc
+
+This project runs models and follows methods made by others. No model weights are included.
+- Wan 2.2 by the Wan team (Apache-2.0): the video model.
+- TurboDiffusion by thu-ml (Apache-2.0): the 4-step INT8 model, its quantised layers, and sparse-linear attention (SLA).
+- lightx2v (Apache-2.0): the INT8 weights that load_rows() can read.
